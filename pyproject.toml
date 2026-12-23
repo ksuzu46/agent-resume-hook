@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-resume-hook"
+version = "0.1.0"
+description = "Session hook for Claude Code and Codex that tells the terminal how to resume the session (OSC 7577)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ksuzu46" }]
+keywords = ["osc7577", "claude-code", "codex", "herdr", "terminal"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Terminals",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/ksuzu46/agent-resume-hook"
+Repository = "https://github.com/ksuzu46/agent-resume-hook"
+Issues = "https://github.com/ksuzu46/agent-resume-hook/issues"
+
+[project.scripts]
+agent-resume-hook = "agent_resume_hook:main"
+
+[tool.setuptools]
+py-modules = ["agent_resume_hook"]
